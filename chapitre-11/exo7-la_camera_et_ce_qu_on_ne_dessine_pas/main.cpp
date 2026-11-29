@@ -1,8 +1,8 @@
 #include <iostream>
 
 int main() {
-    int x, y, l, h, cx, cy, vueL, vueH, n;
-    std::cin >> x >> y >> l >> h >> cx >> cy >> vueL >> vueH >> n;
+    int vpX, vpY, l, h, cx, cy, vueL, vueH,n;
+    std::cin >> vpX >> vpY >> l >> h >> cx >> cy >> vueL >> vueH >> n;
 
     int gauche = cx - vueL / 2;
     int droite = cx + vueL / 2;
@@ -20,8 +20,8 @@ int main() {
             std::cout << "HORS VUE\n";
             ecartes++;
         } else {
-           int ex = x + (x - gauche) * l / vueL;
-            int ey = y + (y - haut) * h / vueH;
+            int ex = vpX + (x - gauche) * l / vueL;
+            int ey = vpY + (y - haut) * h / vueH;
             std::cout << ex << " " << ey << "\n";
             visibles++;
         }
