@@ -18,7 +18,7 @@ int main () {
         }
     }
     std::cout<<"DEDANS "<< dedans<<"\n";
-    std::cout<<"HORS ECRAN"<< hors<<"\n";
+    std::cout<<"HORS ECRAN "<< hors<<"\n";
     
     return 0;
     
