@@ -30,7 +30,7 @@ int main(){
     }
     
     std::cout<<"PIXELS CONSTANT"<<" "<<(pixel ? "oui" : "non")<<"\n";
-    std::cout<<"MONDE CONSTANT "<<" "<<(monde ? "oui": "non")<<"\n";
+    std::cout<<"MONDE CONSTANT"<<" "<<(monde ? "oui": "non")<<"\n";
 
     return 0;
 }
