@@ -1,8 +1,8 @@
 #include<iostream>
 
 int ntours(int v, int d, int  l ){
-    if (v <= 0 || d <= 0) { return 0;}
     int reste = l - d;
+    if (v <= 0 || reste <= 0) { return 0;}
     return (reste + v - 1) / v;
 }
 
