@@ -56,7 +56,7 @@ int main() {
     int totalSans = 0, totalAvec = 0;
     for (int i = 1; i < n; i++) {
         std::cout << noms[i] << " " << sans[i] << " " << avec[i] << "\n";
-        totalSans+= sans[i];
+        totalSans += sans[i];
         totalAvec += avec[i];
     }
     std::cout << "TOTAL SANS " << totalSans << "\n";
