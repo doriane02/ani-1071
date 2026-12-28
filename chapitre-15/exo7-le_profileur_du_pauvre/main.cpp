@@ -10,7 +10,7 @@ struct Bloc {
 };
 
 int main() {
-    
+
     int n;
     std::cin >> n;
 
@@ -48,4 +48,6 @@ int main() {
     long long comptTete = (general == 0) ? 0 : tete * 100 / general;
     std::cout << "TOTAL " << general << "\n";
     std::cout << "TETE " << comptTete << "\n";
+
+    return 0;
 }
